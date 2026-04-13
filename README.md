@@ -10,10 +10,10 @@
 - Built projects in fintech, healthcare, and job analytics  
 - Focused on solving business problems using data  
 ### Featured Projects
-- UPI Fraud Detection → [https://github.com/dharshanC31/upi-fraud-detection]
-- Job Market Intelligence → [https://github.com/dharshanC31/job-market-intelligence]
+- UPI Fraud Detection → [https://github.com/dharshanC31/upi-fraud-analysis]
+- Job Market Intelligence → [https://github.com/dharshanC31/job-market-analysis]
 - Diabetes Risk Analysis → [https://github.com/dharshanC31/diabetes-risk-analysis]
-  Men's Jeans Trend Predictor → [https://github.com/dharshanC31/mens-jeans-trend-predictor]
+  Men's Jeans Trend Predictor → [https://github.com/dharshanC31/myntra-trend-analysis]
 ### Skills
 - SQL (Joins, Aggregations)
 - Python (Pandas, Data Analysis)
